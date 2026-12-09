@@ -1,1 +1,1 @@
-# linux-b-sico
+# linux-basico
